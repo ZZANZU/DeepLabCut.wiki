@@ -1,1 +1,1 @@
-Welcome to the DeepLabCut wiki!
+- 전체적인 과정에 대한 가이드는 [이곳](https://github.com/AlexEMG/DeepLabCut/blob/master/docs/UseOverviewGuide.md#how-to-guides)을 참고하기
