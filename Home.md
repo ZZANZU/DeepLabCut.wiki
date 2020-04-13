@@ -7,7 +7,7 @@
 
 - 곧 출시되는 2.2 버전(maDeepLabCut)에서는 multi-animal에 대한 pose estimation도 지원할 예정.
 
-## 과정
+## 과정 ([link](https://github.com/AlexEMG/DeepLabCut/blob/master/docs/UseOverviewGuide.md#option-3-using-the-program-terminal-start-ipython))
 ### 프로젝트 생성 및 설정
 ### 라벨링할 프레임 선정
 ### 라벨링
