@@ -9,8 +9,12 @@
 
 ## 과정 ([link](https://github.com/AlexEMG/DeepLabCut/blob/master/docs/UseOverviewGuide.md#option-3-using-the-program-terminal-start-ipython))
 ### 프로젝트 생성 및 설정
+- 프레임 추출용 영상은 따로 한 곳에 모아두고, 프로젝트 생성시 해당 경로를 지정해놓으면 자동으로 프로젝트 폴더의 videos 폴더에 복사됨(자동으로 config.yaml의 video_set에 추가됨)
+
 ### 라벨링할 프레임 선정
 ### 라벨링
+- 라벨링할 이미지는 .png 파일이어야함!
+
 ### Check Annotated Frames
 ### 학습 데이터셋 생성
 ### 모델 학습
