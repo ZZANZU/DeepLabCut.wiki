@@ -6,3 +6,6 @@
 
 ## 학습
 - 특정 step(checkpoint)부터 학습시키고싶으면 pose_config.yaml의 init_weights값에 해당 checkpoint 파일의 경로를 추가해주면 됨. [Ref](https://github.com/AlexEMG/DeepLabCut/blob/master/docs/functionDetails.md#g-train-the-network)
+```
+init_weights: /home/petpeotalk/Desktop/DeepLabCut/examples/DeepLabCut Test-zzanzu-deeplabcut-2020-04-28/dlc-models/iteration-0/DeepLabCut TestApr28-trainset95shuffle1/train/snapshot-80000
+```
