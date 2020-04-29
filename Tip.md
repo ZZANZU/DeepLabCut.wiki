@@ -13,4 +13,4 @@ init_weights: /home/petpeotalk/Desktop/DeepLabCut/examples/DeepLabCut Test-zzanz
 ```
 
 ## config.yaml
-- p-cutoff : This specifies the threshold of the likelihood and helps distinguisheing likely body parts from uncertain ones. The default is set to 0.1
+- `p-cutoff` : This specifies the threshold of the likelihood and helps distinguisheing likely body parts from uncertain ones. The default is set to 0.1
