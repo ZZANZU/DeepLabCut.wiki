@@ -4,8 +4,13 @@
 ## 라벨링
 - input 이미지는 png 형식이어야함(최신 버전에서는 JPG도 지원한다고 함)
 
+- 만약에 body part(key point 찍을 부위)가 안보이면 라벨링하면 안됨(DeepLabCut 논문의 **D.Label Frames** 참고)
+
 ## 학습
 - 특정 step(checkpoint)부터 학습시키고싶으면 pose_config.yaml의 init_weights값에 해당 checkpoint 파일의 경로를 추가해주면 됨. [Ref](https://github.com/AlexEMG/DeepLabCut/blob/master/docs/functionDetails.md#g-train-the-network)
 ```
 init_weights: /home/petpeotalk/Desktop/DeepLabCut/examples/DeepLabCut Test-zzanzu-deeplabcut-2020-04-28/dlc-models/iteration-0/DeepLabCut TestApr28-trainset95shuffle1/train/snapshot-80000
 ```
+
+## config.yaml
+- p-cutoff : This specifies the threshold of the likelihood and helps distinguisheing likely body parts from uncertain ones. The default is set to 0.1
