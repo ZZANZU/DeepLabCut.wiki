@@ -1,7 +1,7 @@
 ## 데이터
 - 데이터 key point(joint) 변경시 데이터 csv 파일을 변경하는데, 이때는 `deeplabcut.convertcsv2h5(path_config_file)` 실행해줘야함.
 
-- 영상 데이터는 1080p 이면 extract_frame에서 에러남. 720p 이하 화질이어야 하는듯.
+- 영상 데이터는 1080p 이면 extract_frame에서 에러남. 720p 이하 화질이어야 하는듯. 온라인에서 화질 변환해주는거 있으니 [여기](https://video.online-convert.com/convert-to-mp4)서 하면 됨
 
 ## 라벨링
 - input 이미지는 png 형식이어야함(최신 버전에서는 JPG도 지원한다고 함)
