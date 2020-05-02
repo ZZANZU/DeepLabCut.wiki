@@ -8,6 +8,8 @@
 
 - 만약에 body part(key point 찍을 부위)가 안보이면 라벨링하면 안됨(DeepLabCut 논문의 **D.Label Frames** 참고)
 
+- key point 순서는 왼쪽 오른쪽을 왔다갔다 안하는게 좋음
+
 ## 학습
 - 특정 step(checkpoint)부터 학습시키고싶으면 pose_config.yaml의 init_weights값에 해당 checkpoint 파일의 경로를 추가해주면 됨. [Ref](https://github.com/AlexEMG/DeepLabCut/blob/master/docs/functionDetails.md#g-train-the-network)
 ```
