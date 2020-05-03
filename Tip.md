@@ -16,5 +16,8 @@
 init_weights: /home/petpeotalk/Desktop/DeepLabCut/examples/DeepLabCut Test-zzanzu-deeplabcut-2020-04-28/dlc-models/iteration-0/DeepLabCut TestApr28-trainset95shuffle1/train/snapshot-80000
 ```
 
+## 테스트
+- 새로운 영상에 학습시킨 모델로 skeleton을 확인하고 싶은 경우, [add_video], [analyze_video]후 [create_labeled_video]를 실행시키면됨. 
+
 ## config.yaml
 - `p-cutoff` : This specifies the threshold of the likelihood and helps distinguisheing likely body parts from uncertain ones. The default is set to 0.1
