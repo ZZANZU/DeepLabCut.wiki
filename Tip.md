@@ -19,5 +19,7 @@ init_weights: /home/petpeotalk/Desktop/DeepLabCut/examples/DeepLabCut Test-zzanz
 ## 테스트
 - 새로운 영상에 학습시킨 모델로 skeleton을 확인하고 싶은 경우, [add_video], [analyze_video]후 [create_labeled_video]를 실행시키면됨. 
 
+- loss 값의 의미 [Ref](https://github.com/AlexEMG/DeepLabCut/issues/562)
+
 ## config.yaml
 - `p-cutoff` : This specifies the threshold of the likelihood and helps distinguisheing likely body parts from uncertain ones. The default is set to 0.1
