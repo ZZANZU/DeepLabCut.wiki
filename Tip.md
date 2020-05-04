@@ -10,6 +10,8 @@
 
 - key point 순서는 왼쪽 오른쪽을 왔다갔다 안하는게 좋음
 
+- Pairwise한 prediction을 지원하지 않는 이유 [Ref](https://github.com/AlexEMG/DeepLabCut/issues/219)
+
 ## 학습
 - 특정 step(checkpoint)부터 학습시키고싶으면 pose_config.yaml의 init_weights값에 해당 checkpoint 파일의 경로를 추가해주면 됨. [Ref](https://github.com/AlexEMG/DeepLabCut/blob/master/docs/functionDetails.md#g-train-the-network)
 ```
