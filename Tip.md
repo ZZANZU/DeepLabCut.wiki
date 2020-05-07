@@ -28,3 +28,7 @@ init_weights: /home/petpeotalk/Desktop/DeepLabCut/examples/DeepLabCut Test-zzanz
 
 ## config.yaml
 - `p-cutoff` : This specifies the threshold of the likelihood and helps distinguisheing likely body parts from uncertain ones. The default is set to 0.1
+
+## 여러 객체 검출?
+- 현재 작업중이라고 함. [Ref](https://forum.image.sc/t/multiple-animals-tracking-and-real-time-tracking/29205/5)
+- [뭔가 영감을 주는 영상](https://www.youtube.com/watch?time_continue=107&v=LgaHoFBpE2k&feature=emb_title)
