@@ -3,6 +3,9 @@
 
 - 영상 데이터는 1080p 이면 extract_frame에서 에러남. 720p 이하 화질이어야 하는듯. 온라인에서 화질 변환해주는거 있으니 [여기](https://video.online-convert.com/convert-to-mp4)서 하면 됨
 
+- 데이터 수는 얼마나 되어야 하는가? [Ref](https://forum.image.sc/t/poor-performance-issue/36938/2) => 논문에서는 1080장, 최소 iter는 20만
+![](https://user-images.githubusercontent.com/26498433/81250199-5161a980-905b-11ea-9870-9b5c3369f19d.png)
+
 ## 라벨링
 - input 이미지는 png 형식이어야함(최신 버전에서는 JPG도 지원한다고 함)
 
