@@ -32,3 +32,4 @@ init_weights: /home/petpeotalk/Desktop/DeepLabCut/examples/DeepLabCut Test-zzanz
 ## 여러 객체 검출?
 - 현재 작업중이라고 함. [Ref](https://forum.image.sc/t/multiple-animals-tracking-and-real-time-tracking/29205/5)
 - [뭔가 영감을 주는 영상](https://www.youtube.com/watch?time_continue=107&v=LgaHoFBpE2k&feature=emb_title)
+- [실제 쥐 영상](https://www.youtube.com/watch?v=6zDh7E0F8IY)
