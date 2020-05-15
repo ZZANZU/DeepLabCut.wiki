@@ -1,3 +1,7 @@
+## 긴급(05/14)
+- 강아지 포즈 인식이 가능한 모델 weight가 공개되었다...! 곧 가이드가 더 나올 예정인듯 하다! 
+- [링크](http://www.mousemotorlab.org/dlc-modelzoo)
+
 ## 개요
 - 전체적인 과정에 대한 가이드는 [이곳](https://github.com/AlexEMG/DeepLabCut/blob/master/docs/UseOverviewGuide.md#how-to-guides)을 참고하기
 
