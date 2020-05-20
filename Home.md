@@ -21,7 +21,7 @@
 ### 3. 라벨링
 - 라벨링할 이미지는 .png 파일이어야함!
 
-### Check Annotated Frames(Optional)
+### (Optional) Check Annotated Frames
 
 ### 4. 학습 데이터셋 생성
 
