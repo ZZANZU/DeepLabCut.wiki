@@ -24,4 +24,6 @@
 ### 학습 데이터셋 생성
 ### 모델 학습
 ### 학습된 모델 테스트
+- evaluate_network()를 통해 미리 나눠놨던 validation 데이터에 대해서 inference를 진행한다.
+- inference 결과 실제 key point의 위치와의 pixel 차이 정도를 가지고 최적의 step을 선정한다. [Ref](http://marketology.co.kr/google-ads/%EA%B5%AC%EA%B8%80-%EA%B4%91%EA%B3%A0-%EC%86%8C%EA%B0%9C-%EC%95%A0%EB%93%9C%EC%9B%8C%EC%A6%88%EB%9E%80/)
 ### Video Analysis and Plotting Results
