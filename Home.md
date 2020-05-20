@@ -13,17 +13,21 @@
 - 곧 출시되는 2.2 버전(maDeepLabCut)에서는 multi-animal에 대한 pose estimation도 지원할 예정.
 
 ## 과정 ([link](https://github.com/AlexEMG/DeepLabCut/blob/master/docs/UseOverviewGuide.md#option-3-using-the-program-terminal-start-ipython))
-### 프로젝트 생성 및 설정
+### 1. 프로젝트 생성 및 설정
 - 프레임 추출용 영상은 따로 한 곳에 모아두고, 프로젝트 생성시 해당 경로를 지정해놓으면 자동으로 프로젝트 폴더의 videos 폴더에 복사됨(자동으로 config.yaml의 video_set에 추가됨)
 
-### 라벨링할 프레임 선정
-### 라벨링
+### 2. 라벨링할 프레임 선정
+
+### 3. 라벨링
 - 라벨링할 이미지는 .png 파일이어야함!
 
-### Check Annotated Frames
-### 학습 데이터셋 생성
-### 모델 학습
-### 학습된 모델 테스트
+### Check Annotated Frames(Optional)
+
+### 4. 학습 데이터셋 생성
+
+### 5. 모델 학습
+
+### 6. 학습된 모델 테스트
 - evaluate_network()를 통해 미리 나눠놨던 validation 데이터에 대해서 inference를 진행한다.
 - inference 결과 실제 key point의 위치와의 pixel 차이 정도를 가지고 최적의 step을 선정한다. [Ref](https://gitter.im/DeepLabCut/community?at=5d83b64fe45b6d47321e997c)
 ### Video Analysis and Plotting Results
